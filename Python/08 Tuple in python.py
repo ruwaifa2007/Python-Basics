@@ -18,7 +18,7 @@ print("Accessing the last element of the tuple:", tuple1[-1]) # negative indexin
 
 print("Length of the tuple:", len(tuple1))
 
-# TUPLES ARE IMMUTABLE SO IF YOY TRY TO CHANGE AN ELEMENT, YOU WILL GET AN ERROR
+# TUPLES ARE IMMUTABLE SO IF YOU TRY TO CHANGE AN ELEMENT, YOU WILL GET AN ERROR
 # Reading a value is allowed:
 
 print("Reading tuple1[0]:", tuple1[0])
