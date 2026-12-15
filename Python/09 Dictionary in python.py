@@ -1,4 +1,4 @@
-# DEFINITION: A dictionary is a BUILT-IN DATA TYPE in Python thatstores data in KEY-VALUE PAIRS. 
+# DEFINITION: A dictionary is a BUILT-IN DATA TYPE in Python that stores data in KEY-VALUE PAIRS. 
 # Each key has one value attached to it.
 word_meaning = {"cat": "a small animal"}   # one key-value pair
 
